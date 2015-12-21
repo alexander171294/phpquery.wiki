@@ -8,7 +8,7 @@ Segundo te diremos que la versión actual es la 1.0 RC-1
 
 Las páginas que te pueden interesar:
 
-* Referencias generales
+* [Referencias Generales](https://github.com/alexander171294/phpquery/wiki/References%5BES%5D)
 * Guia para principiantes (Para principiantes)
 * Guia de introducción (Para programadores con conocimiento previo)
 * Advanced Guide (Para programadores que necesitan más detalles)
