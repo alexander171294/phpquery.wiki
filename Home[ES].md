@@ -13,6 +13,6 @@ Las páginas que te pueden interesar:
 * Guia de introducción (Para programadores con conocimiento previo)
 * Advanced Guide (Para programadores que necesitan más detalles)
 * Errores comunes
-* Guía de actualización a nuevas versiones
+* [Guía de actualización](https://github.com/alexander171294/phpquery/wiki/Guide%23Update%5BES%5D)
 
 Eso es todo por hoy :+1: 
