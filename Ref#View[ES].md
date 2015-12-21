@@ -8,6 +8,14 @@
 
 **Web designers**
 
+* [Mostrar variable](https://github.com/alexander171294/phpquery/wiki/Ref%23View%5BES%5D#mostrar-variable)
+* [Mostrar constante](https://github.com/alexander171294/phpquery/wiki/Ref%23View%5BES%5D#constantes)
+* [Globales](https://github.com/alexander171294/phpquery/wiki/Ref%23View%5BES%5D#globales)
+* [URL/URL FULL](https://github.com/alexander171294/phpquery/wiki/Ref%23View%5BES%5D#url--urlfull)
+* [Dumpear variable](https://github.com/alexander171294/phpquery/wiki/Ref%23View%5BES%5D#var_dump-dump)
+* [Utilizar IF](https://github.com/alexander171294/phpquery/wiki/Ref%23View%5BES%5D#if-en-la-vista)
+* [Utilizar FOR o LOOP](https://github.com/alexander171294/phpquery/wiki/Ref%23View%5BES%5D#loop)
+
 # Referencias de clase View para desarrolladores PHP:
 
 ## Agregar variable a vista
