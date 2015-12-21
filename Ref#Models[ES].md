@@ -87,11 +87,35 @@ Esta función fué diseñada para un entorno privado, no obstante si por algún 
 
 También puede ser útil si usted necesita devolver el objeto al estado actual del registro en la db, si usted lo alteró pero no le interesa guardar los cambios e incluso quiere regresar al valor previo puede utilizar populate, pero tenga en cuenta que genera consultas a la db y un consumo de recursos extras que se puede evitar.
 
-## Table save()
+`$miObjeto->populate()`
 
+## Table save($showPopulateError = false)
 
+Save le permite volcar todos los cambios realizados al registro correspondiente, en caso de ser un registro nuevo la función save ejecutará un insert, en caso de existir el registro ejecutará un update, si usted realiza lo siguiente:
+
+`$objeto = new Modelo()`
+
+`$objeto->campo = 'valor';`
+
+`$objeto->save();`
+
+`$objeto->campo = 'nuevo valor';`
+
+`$objeto->save();`
+
+La primer llamada a save ejecutará un insert, y además devolverá el id autoincremental (en caso de existir)
+
+La segunda llamada ejecutará update sobre el registro previamente insertado, cambiando el valor previamente seteado.
 
 ## Table delete()
+
+La función delete elimina el registro correspondiente (independientemente de si se ejecutó save)
+
+`$objeto = new model(12);`
+
+`$objeto->delete();`
+
+El ejemplo eliminaría el registro con pk = 12 de la tabla model.
 
 ## Table getAll()
 
