@@ -78,3 +78,63 @@ Puede ser utilizada de la siguiente forma: {%variableGlobal%}
 ### Ejemplo
 
 `<title>Usted esta viendo {%fileController%}</title>`
+
+## URL / URL:FULL
+
+### Explicación
+
+URL Está diseñado para obtener el enlace actualmente abierto (http://ejemplo.com) pero solo hasta el dominio.
+
+URL:FULL Está diseñado para obtener el enlace actualmente abierto pero completo (http://ejemplo.com/1/ver.html)
+
+### Ejemplos
+
+`{url}`
+
+`{url:full}`
+
+## Var_dump (DUMP)
+
+### Explicación
+
+Esto puede ser muy útil a la hora de debuguear pues lo que hace es ejecutar var_dump sobre una variable y mostrar el tipo de dato y el contenido de la misma.
+
+### Ejemplo
+
+{dump=$variable}
+
+{dump=$variable->propiedad}
+
+## If en la vista
+
+### Explicación
+
+Puede utilizar una estructura if en la vista con las siguientes etiquetas: {if=""} {else} {/if} donde else es opcional se acepta todo tipo de comparación.
+
+### Ejemplo
+
+`{if="($variable == $otra->propiedad) && CONSTANTE"} SE CUMPLE {else} NO SE CUMPLE {/if}`
+
+## Loop
+
+### Explicación
+
+Esto es el equivalente al foreach de php y tiene la siguiente estructura:
+
+{loop=$variables as $variable_individual}
+
+{loop=$variables as $key to $variable_individual}
+
+donde la primer variables ($variables) es el arreglo asociativo (o no) de valores que será puesto en $variable_individual
+
+en el segundo ejemplo se agrega $key que es el indice o indice asociaciativo del arreglo.
+
+Ambas variables ¿ pueden ser utilizadas luego dentro del bucle (y solo dentro del mismo).
+
+la primer variable ($variables) se puede utilizar ->propiedad ['indice'] (no es multidimensional solo es válido para la primera dimensión o propiedad) pero en $key y $variable_individual no se puede utilizar arreglos ni objetos.
+
+### Ejemplo
+
+`Seleccione categoria <select>{loop=$categorias as $id to $categoria} <option value="{$id}">{$categoria}</option> {/loop}</select>`
+
+Para más información vea la guía de introducción a PHPQuery.
