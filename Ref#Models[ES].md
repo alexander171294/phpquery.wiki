@@ -12,6 +12,7 @@ Se basan en una pequeña clase que representa a la tabla en cuestión,
 Donde categoria_gif es el nombre de la tabla, luego hay que crear una propiedad publica por cada campo existente.
 
 `public $id_gif;`
+
 `public $id_categoria;`
 
 Adicionalmente es necesario declarar una propiedad primaryKeys para establecer la clave o las claves primarias.
@@ -35,6 +36,7 @@ una vez creado el objeto como en el ejemplo anterior usted puede acceder a los p
 Luego de manipular los datos puede volcar los datos en la tabla llamando al método save:
 
 `$miRegistro->campo = 'valor';`
+
 `$miRegistro->save();`
 
 En caso de ser un registro nuevo $miRegistro->save() devolverá el id correspondiente (solo en caso de tener un autoincrement y ser un solo primaryKey)
@@ -48,8 +50,11 @@ Puede utilizar getAll() para obtener todos los registros de la tabla (método es
 Si necesita obtener de una forma específica puede crear su propio metodo estático para obtener por ejemplo un count
 
 `static public function countAllRecords()`
+
 `{`
+
    `// my code`
+
 `}`
 
 Tenga en cuenta que tiene acceso a una instancia de PDO conectada a la db en _::$db y puede llamar a los metodos de la clase nativa de PHP pdo para crear su función o llamar a parent::getAll con modificadores específicos para obtener su registro.
