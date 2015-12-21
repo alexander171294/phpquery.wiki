@@ -13,4 +13,4 @@ Beginners Guide (For beginners programmers)
 Started Guide (For normal programmers)
 Advanced Guide (For advanced programmers)
 
-Eso es todo por hoy :8ball: 
+Eso es todo por hoy :+1: 
