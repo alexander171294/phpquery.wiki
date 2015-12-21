@@ -43,14 +43,14 @@ En caso de ser un registro nuevo $miRegistro->save() devolverá el id correspond
 
 Puede utilizar getAll() para obtener todos los registros de la tabla (método estático) tenga en cuenta que puede adaptarlo a sus necesidades (para más información dirigirse a referencias ORM).
 
-categoria_gif::getAll()
+`categoria_gif::getAll()`
 
 Si necesita obtener de una forma específica puede crear su propio metodo estático para obtener por ejemplo un count
 
-static public function countAllRecords()
-{
-   // my code
-}
+`static public function countAllRecords()`
+`{`
+   `// my code`
+`}`
 
 Tenga en cuenta que tiene acceso a una instancia de PDO conectada a la db en _::$db y puede llamar a los metodos de la clase nativa de PHP pdo para crear su función o llamar a parent::getAll con modificadores específicos para obtener su registro.
 
