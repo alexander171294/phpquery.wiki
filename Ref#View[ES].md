@@ -2,11 +2,9 @@
 
 **PHP Devs**
 
-[Agregar variable](https://github.com/alexander171294/phpquery/wiki/Ref%23View%5BES%5D#agregar-variable-a-vista)
-
-[Mostrar una vista](https://github.com/alexander171294/phpquery/wiki/Ref%23View%5BES%5D#mostrar-una-vista)
-
-[Configuración](https://github.com/alexander171294/phpquery/wiki/Ref%23View%5BES%5D#configuraci%C3%B3n) - [Parametros](https://github.com/alexander171294/phpquery/wiki/Ref%23View%5BES%5D#par%C3%A1metros) - [Ejemplo](https://github.com/alexander171294/phpquery/wiki/Ref%23View%5BES%5D#ejemplo-de-configuraci%C3%B3n)
+* [Agregar variable](https://github.com/alexander171294/phpquery/wiki/Ref%23View%5BES%5D#agregar-variable-a-vista)
+* [Mostrar una vista](https://github.com/alexander171294/phpquery/wiki/Ref%23View%5BES%5D#mostrar-una-vista)
+* [Configuración](https://github.com/alexander171294/phpquery/wiki/Ref%23View%5BES%5D#configuraci%C3%B3n) - [Parametros](https://github.com/alexander171294/phpquery/wiki/Ref%23View%5BES%5D#par%C3%A1metros) - [Ejemplo](https://github.com/alexander171294/phpquery/wiki/Ref%23View%5BES%5D#ejemplo-de-configuraci%C3%B3n)
 
 **Web designers**
 
