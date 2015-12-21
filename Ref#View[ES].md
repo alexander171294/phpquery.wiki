@@ -89,13 +89,13 @@ Puede definir las constantes con define('constante', 'valor');
 
 Las variables globales son almacenadas en forma de arreglo dentro de _::$globals (una propiedad estática de la clase core) pueden ser almacenadas por el código en un controlador, pero el objetivo es guardar variables del framework como por ejemplo el controlador actual para poder ser utilizado en la vista.
 
-Por el momento solo existe una variable global que es el controlador que se está ejecutando y que llama a la vista en el momento de su aparición, fileController.
+Por el momento solo existen dos variables globales que son el archivo controlador y el controlador que se está ejecutando y que llama a la vista en el momento de su aparición, fileController y controller.
 
 Puede ser utilizada de la siguiente forma: {%variableGlobal%}
 
 ### Ejemplo
 
-`<title>Usted esta viendo {%fileController%}</title>`
+`<title>Usted esta viendo {%controller%} definido en el archivo {%fileController%}</title>`
 
 ## URL / URL:FULL
 
