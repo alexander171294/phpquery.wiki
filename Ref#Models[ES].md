@@ -71,9 +71,25 @@ Para más información sobre factory por favor dirigirse a referencias de Core/P
 
 ## Table __construct()
 
+`__construct($ids = null)`
+
+La variable $ids puede contener un valor nulo, un string o int con el valor del id a crear, o un arreglo en caso de tener más de una primaryKey.
+
+Hay que tener en cuenta lo siguiente, la propiedad primaryKeys es utilizada unicamente para la obtención de los registros, es decir, que depende de como esté definida el constructor creará los objetos, si usted tiene dos claves primarias definidas necesita enviar como parámetro ambas claves primarias (ambos valores), usted debe analizar si en la mayoría de los casos utilizará ambas claves primarias o una sola, si usted en la mayoría de los casos utilizará una específica u otro campo que no sea PK, para crear los registros, es importante que defina de esa forma las PK, luego para casos excepcionales puede utilizar un filtro y una función específica para crear el objeto.
+
+En caso de ser mas de una PK usted necesita crear un arreglo que coincidan el orden de los valores con el orden de la definición de private primaryKeys = array('primaryKey1', 'primaryKey2'); etc.
+
+Luego en el constructor debe poner new myTable('value of PK1', 'value of PK2') si no agrega la misma cantidad de parametros que primaryKeys usted obtendrá un error de nivel eORM3 FATAL que frenará la ejecución del código.
+
 ## Table populate()
 
+Esta función fué diseñada para un entorno privado, no obstante si por algún motivo usted cree que los valores del registro cambiaron y quiere volver a recolectar todos los valores en el objeto correspondiente puede llamar a populate, tenga en cuenta que todos los cambios que haya realizado serán ignorados y se volverá el objeto al estado que se encuentra el registro en la db.
+
+También puede ser útil si usted necesita devolver el objeto al estado actual del registro en la db, si usted lo alteró pero no le interesa guardar los cambios e incluso quiere regresar al valor previo puede utilizar populate, pero tenga en cuenta que genera consultas a la db y un consumo de recursos extras que se puede evitar.
+
 ## Table save()
+
+
 
 ## Table delete()
 
