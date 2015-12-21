@@ -3,11 +3,8 @@
 **Referencia Modelos**
 
 * [Introducción](https://github.com/alexander171294/phpquery/wiki/Ref%23Models%5BES%5D#introducci%C3%B3n)
-
 * [Obtener un registro](https://github.com/alexander171294/phpquery/wiki/Ref%23Models%5BES%5D#obtener-un-registro)
-
 * [Utilizacion de un registro](https://github.com/alexander171294/phpquery/wiki/Ref%23Models%5BES%5D#utilizaci%C3%B3n-de-un-registro)
-
 * [Obtener multiples registros](https://github.com/alexander171294/phpquery/wiki/Ref%23Models%5BES%5D#obtener-multiples-registros)
 
 **Referencia ORM**
@@ -16,9 +13,7 @@
 * [Table populate](https://github.com/alexander171294/phpquery/wiki/Ref%23Models%5BES%5D#table-populate)
 * [Table save](https://github.com/alexander171294/phpquery/wiki/Ref%23Models%5BES%5D#table-saveshowpopulateerror--false)
 * [Table delete](https://github.com/alexander171294/phpquery/wiki/Ref%23Models%5BES%5D#table-delete)
-
 * [Table getAll](https://github.com/alexander171294/phpquery/wiki/Ref%23Models%5BES%5D#table-getall)
-
 * [Control de errores](https://github.com/alexander171294/phpquery/wiki/Ref%23Models%5BES%5D#control-de-errores)
 
 **Referencia Helper**
