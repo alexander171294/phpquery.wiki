@@ -12,5 +12,7 @@ Las páginas que te pueden interesar:
 * Guia para principiantes (Para principiantes)
 * Guia de introducción (Para programadores con conocimiento previo)
 * Advanced Guide (Para programadores que necesitan más detalles)
+* Errores comunes
+* Guía de actualización a nuevas versiones
 
 Eso es todo por hoy :+1: 
