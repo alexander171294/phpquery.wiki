@@ -41,3 +41,40 @@ En index.php para cambiar la extensión de las vistas usted podría utilizar:
 `tplData::$extension = '.html';`
 
 # Referencias de clase View para diseñadores web:
+
+## Mostrar variable
+
+### Explicación
+
+Puede utilizar {$nombre} para mostrar una variable previamente asignada en el controlador.
+
+Se aceptan también arreglos o clases: {$nombre->propiedad} {$nombre['indice']} {$nombre[1]}
+
+### Ejemplo
+
+`<h1>{$titulo}</h1>`
+
+## Constantes
+
+### Explicación
+
+De la misma forma que las variables, las constantes pueden ser mostradas {#constante#} tenga en cuenta que no se aceptan constantes objetos ni arreglos.
+Puede definir las constantes con define('constante', 'valor');
+
+### Ejemplo
+
+`<script>var key = {#API_FACEBOOK#};</script>`
+
+## Globales
+
+### Explicación
+
+Las variables globales son almacenadas en forma de arreglo dentro de _::$globals (una propiedad estática de la clase core) pueden ser almacenadas por el código en un controlador, pero el objetivo es guardar variables del framework como por ejemplo el controlador actual para poder ser utilizado en la vista.
+
+Por el momento solo existe una variable global que es el controlador que se está ejecutando y que llama a la vista en el momento de su aparición, fileController.
+
+Puede ser utilizada de la siguiente forma: {%variableGlobal%}
+
+### Ejemplo
+
+`<title>Usted esta viendo {%fileController%}</title>`
