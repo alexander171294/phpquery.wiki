@@ -131,7 +131,7 @@ en el segundo ejemplo se agrega $key que es el indice o indice asociaciativo del
 
 Ambas variables ¿ pueden ser utilizadas luego dentro del bucle (y solo dentro del mismo).
 
-la primer variable ($variables) se puede utilizar ->propiedad ['indice'] (no es multidimensional solo es válido para la primera dimensión o propiedad) pero en $key y $variable_individual no se puede utilizar arreglos ni objetos.
+la primer variable ($variables) se puede utilizar ->propiedad [indice] (no es multidimensional solo es válido para la primera dimensión o propiedad) pero en $key y $variable_individual no se puede utilizar arreglos ni objetos.
 
 ### Ejemplo
 
