@@ -119,12 +119,36 @@ El ejemplo eliminaría el registro con pk = 12 de la tabla model.
 
 ## Table getAll()
 
+`getAll($adding = null, $style = PDO::FETCH_ASSOC)`
+
+getAll genera una consulta para todos los registros disponibles, pero es bastante flexible puesto que el parametro $adding permite agregar una porción de SQL perteneciente al grupo WHERE-ORDER-LIMIT, es decir puedes enviar un WHERE, un ORDER, un LIMIT como string en adding para agregar a la consulta y así no obtener todos sino todos los que cumplan con dichas condiciones.
+
+El parametro $style pertenece a PDO y especifíca a PDO como ejecutar el fetchAll (por favor revisar la documentación de php).
+
+En cuanto al retorno es un arreglo asociativo de los distintos registros que resulta ser compatible con _::factory de Core/PHPQuery (revisar para más información la pagina correspondiente).
+
+Esta función factory transforma el arreglo asociativo a un arreglo de objetos listos para usar.
+
 ## Control de errores
+
+Luego de cualquier save() populate() delete()
+
+Usted puede acceder a la propiedad lastQuery y lastError que devolverán la consulta ejecutada por ORM y el error que generó la misma.
+
+En caso de save con insert tenga en cuenta que orm luego ejecuta un populate para rellenar el objeto con los datos insertados (sobre todo por los autoincrement, etc.) Si usted necesita el lastQuery y lastError de populate debe cambiar el parametro $showPopulateError de save por true (es decir hacer un $obj->save(true);)
+
+Tenga en cuenta que ::getAll no cuenta con lastQuery/lastError
 
 # Referencia Helper
 
 ## Introducción
 
+El helper de modelos puede ser utilizado para crear automáticamente todos los modelos existentes, tenga en cuenta que necesita proveer al script de los datos de la db para que pueda crear los modelos utilizando las tablas existentes.
+
+Actualmente no hay mas información sobre este helper puesto que aún no está publicado y se espera que sea agregado en la versión 1.0 RC-2 (la siguiente versión)
+
 # Referencias CDC
 
 ## Introducción
+
+El componente ORM será propenso a la ejecución de force_cdc, CDC es un mecanismo interno de PHPQuery que permite reemplazar los componentes (Como ORM, View, y otros componentes) por tus propios componentes, es decir si no te gusta nuestro ORM y tienes el tuyo propio o el de otra persona puedes forzar un change default component para reemplazar el orm nativo por el orm que tu quieras, cuando se llame a un force_cdc el componente original NO SERÁ CARGADO para evitar consumo de recursos innecesarios, tampoco será cargada la configuración por defecto del mismo, esto aún no está implementado y se espera agregar para la versión RC-2
