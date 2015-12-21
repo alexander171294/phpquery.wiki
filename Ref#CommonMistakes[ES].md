@@ -2,7 +2,9 @@
 
 ## El framework no funciona
 
-### operador ...
+### Syntax error, unexpected '.' 
+
+Core.php declare_controller: Este error ocurre porque tu versión de php (anterior a 5.6) no soporta el operador T_ELLIPSIS, para solucionar este error debes actualizar tu versión de php a una superior.
 
 ## Mi código genera error
 
