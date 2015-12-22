@@ -15,17 +15,17 @@
 * [cost](https://github.com/alexander171294/phpquery/wiki/Ref%23Core%5BES%5D#cost)
 
 **Propiedades**
-* $db
-* $view
-* $models
-* $session
-* $post - $get - $request
-* $cookie
-* $globals
-* $isPost
+* [$db](https://github.com/alexander171294/phpquery/wiki/Ref%23Core%5BES%5D#db)
+* [$view](https://github.com/alexander171294/phpquery/wiki/Ref%23Core%5BES%5D#view)
+* [$models](https://github.com/alexander171294/phpquery/wiki/Ref%23Core%5BES%5D#models)
+* [$session](https://github.com/alexander171294/phpquery/wiki/Ref%23Core%5BES%5D#session)
+* [$post - $get - $request](https://github.com/alexander171294/phpquery/wiki/Ref%23Core%5BES%5D#post---get---request)
+* [$cookie](https://github.com/alexander171294/phpquery/wiki/Ref%23Core%5BES%5D#cookie)
+* [$globals](https://github.com/alexander171294/phpquery/wiki/Ref%23Core%5BES%5D#globals)
+* [$isPost](https://github.com/alexander171294/phpquery/wiki/Ref%23Core%5BES%5D#ispost-1)
 
 **Otros detalles**
-* obsoletos
+* [obsoletos](https://github.com/alexander171294/phpquery/wiki/Ref%23Core%5BES%5D#obsoletos)
 
 # Funciones
 
