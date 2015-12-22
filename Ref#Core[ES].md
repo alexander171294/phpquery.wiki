@@ -178,8 +178,19 @@ Generalmente posterior a la llamada de esta función se hace efectivo el muestre
 ## attach_footer
 
 ### Objetivos
+
+La idea de attach_footer es crear un pseudo autocall pero que en vez de ejecutar las funciones instantaneamente después de su definición, la misma se ejecuta al finalizar la ejecución de todas las autocalls y el controlador correspondiente.
+
+Attach_footer fué diseñado como contraparte de attach_header (función obsoleta que fué reemplazada por define_autocall) dado el hecho de que attach_header no corre más, probablemente esta función sea renombrada por define_autocall_end
+
 ### Detalles
+
+Su primer parametro es una función que será ejecutada, puede ser anónima o el nombre de una función existente.
+En teoría debería haber un segundo parámetro booleano para dumpear el consumo de la función pero la misma fué diseñada en la época de attach_header donde no se controlaba el consumo individual de las funciones, se prevee que para la versión 1.0-RC2 sea reemplazada por define_autocall_end y se agregue este parametro.
+
 ### Ejemplos
+
+`_::attach_footer(function(){ echo 'hola'; })`
 
 ***
 
