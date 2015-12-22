@@ -197,8 +197,16 @@ En teoría debería haber un segundo parámetro booleano para dumpear el consumo
 ## isPost
 
 ### Objetivos
+
+Comprobar el envío de un formulario utilizando el metodo post (también funciona con ajax)
+
 ### Detalles
+
+Esta función devuelve true si se ejecuta despues de lanzar un formulario como POST, o false al cargar como GET.
+
 ### Ejemplos
+
+if(_::isPost()){ echo 'se envio un formulario'; } else { echo 'no se envio un formulario'; }
 
 ***
 
