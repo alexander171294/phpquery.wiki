@@ -186,7 +186,7 @@ Attach_footer fué diseñado como contraparte de attach_header (función obsolet
 ### Detalles
 
 Su primer parametro es una función que será ejecutada, puede ser anónima o el nombre de una función existente.
-En teoría debería haber un segundo parámetro booleano para dumpear el consumo de la función pero la misma fué diseñada en la época de attach_header donde no se controlaba el consumo individual de las funciones, se prevee que para la versión 1.0-RC2 sea reemplazada por define_autocall_end y se agregue este parametro.
+En teoría debería haber un segundo parámetro booleano para dumpear el consumo de la función pero la misma fué diseñada en la época de attach_header donde no se controlaba el consumo individual de las funciones, se prevee que para la versión 1.0-RC2 sea reemplazada por define_autocall_end y se agregue este parametro. No te contengas de utilizar esta función puesto que cuando se cree la nueva función la actual seguirá funcionando como alias dejando tus códigos plenamente funcionales.
 
 ### Ejemplos
 
