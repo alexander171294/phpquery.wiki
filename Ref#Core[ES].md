@@ -29,7 +29,10 @@
 
 # Funciones
 
+A continuación se especificarán los detalles de todas las funciones públicas disponibles a la última versión del framework (tenga en cuenta que aquellas [funciones obsoletas](https://github.com/alexander171294/phpquery/wiki/Ref%23Core%5BES%5D#obsoletos) se encuentran en la sección de otros detalles)
+
 ## init
+
 
 ## declare/define_controller
 
