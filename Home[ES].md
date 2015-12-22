@@ -15,6 +15,8 @@ Las páginas que te pueden interesar:
 * [Errores Comunes](https://github.com/alexander171294/phpquery/wiki/Ref%23CommonMistakes%5BES%5D)
 * [Guía de actualización](https://github.com/alexander171294/phpquery/wiki/Guide%23Update%5BES%5D)
 
+**Ejemplos** en la carpeta examples
+
 ### Versionado
 
 Explicaremos como creamos las versiones para que tenga una mejor idea de la terminología:
