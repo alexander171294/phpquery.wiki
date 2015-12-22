@@ -214,9 +214,24 @@ if(_::isPost()){ echo 'se envio un formulario'; } else { echo 'no se envio un fo
 
 ### Objetivos
 
+Crear multiples objetos a partir de un arreglo con ids, genera un bucle que instancia objetos de una clase especificada pasandole como parametro el valor del indice específicado.
+La idea es generar objetos a partir del resultado de un fetchAll() muy útil para ORM que genera objetos con el constructor de la clase (como el ORM por defecto)
 
 ### Detalles
+
+_::factory(ARREGLO, INDICE, CLASE)
+
+el arreglo: [0] => { INDICE: valor, OTRA-PROPIEDAD: valor }, [1] => { INDICE: valor, OTRA-PROPIEDAD: valor }
+
+Genera objeto 0 utilizando el valor de indice para construir un objeto de la clase
+$out[0] = new($in[INDICE]);
+Genera objeto 1 con el mismo formato
+$out[1] = new($in[INDICE]);
+Devuelve todos los objetos.
+
 ### Ejemplos
+
+`$objetos = _::factory(modelo::getAll(), 'Primary_Key', 'modelo');`
 
 ***
 
