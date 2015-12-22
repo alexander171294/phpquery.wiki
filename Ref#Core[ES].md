@@ -31,6 +31,8 @@
 
 A continuación se especificarán los detalles de todas las funciones públicas disponibles a la última versión del framework (tenga en cuenta que aquellas [funciones obsoletas](https://github.com/alexander171294/phpquery/wiki/Ref%23Core%5BES%5D#obsoletos) se encuentran en la sección de otros detalles)
 
+***
+
 ## init
 
 ### Objetivo
@@ -52,9 +54,13 @@ Si usted está programando por favor setee el parametro en verdadero, si usted y
 
 `_::init(false);`
 
+***
+
 ## declare/define_controller
 
 La referencia de las funciones define_controller y declare_controllers son propias del manejo de controladores y puede verlas en la [pagina de referncias de controladores](https://github.com/alexander171294/phpquery/wiki/Ref%23Controllers%5BES%5D)
+
+***
 
 ## declare_model
 
@@ -74,6 +80,8 @@ Si ejecuta la función antes de la carga automática, la carga automática para 
 
 `_::declare_model('nombreModelo');`
 
+***
+
 ## declare_extra
 
 ### Objetivos
@@ -87,6 +95,8 @@ Permite por su parametro cargar archivos una sola vez por ejecución de la carpe
 ### Ejemplos
 
 `_::declare_extra('archivo');`
+
+***
 
 ## declare_component
 
@@ -104,6 +114,8 @@ Por defecto hay algunas librerías que usted puede utilizar (por favor revisar e
 ### Ejemplos
 
 `_::declare_component('curl');`
+
+***
 
 ## define_autocall
 
@@ -131,11 +143,37 @@ La función define_autocall también incluye un segundo parametro booleano para 
 
 _::define_autocall(function(){ echo 'Hola mundo!'; });
 
+***
+
 ## execute
 
 ### Objetivos
+
+Execute es la función que efectúa la selección del controlador respondiente a la página actual, luego de ejecutar todos los autocall previos se ejecuta el controlador seleccionado en el parametro de execute, y luego todos las funciones attach_footer (ver detalles más adelante)
+
 ### Detalles
+
+Es la función principal sin la misma no se ejecutaría ningún controlador.
+Generalmente se pasa como parámetro una variable que tiene el nombre del controlador cargado (también podría verse como el nombre de la sección del sitio web a mostrar).
+
+Generalmente posterior a la llamada de esta función se hace efectivo el muestreo de "vistas" es decir generar el resultado de los diseños con _::$view->execute();
+
 ### Ejemplos
+
+`_::execute('ControllerName');`
+
+***
+
+`// then set the variable for select controller (in this case "action")`
+
+`$action = isset($_GET['action']) ? $_GET['action'] : 'home';`
+
+`// execute the action (that is, call controller set in $action if exist)`
+
+`_::execute($action);`
+
+
+***
 
 ## attach_footer
 
@@ -143,11 +181,15 @@ _::define_autocall(function(){ echo 'Hola mundo!'; });
 ### Detalles
 ### Ejemplos
 
+***
+
 ## isPost
 
 ### Objetivos
 ### Detalles
 ### Ejemplos
+
+***
 
 ## factory
 
@@ -155,11 +197,15 @@ _::define_autocall(function(){ echo 'Hola mundo!'; });
 ### Detalles
 ### Ejemplos
 
+***
+
 ## redirect
 
 ### Objetivos
 ### Detalles
 ### Ejemplos
+
+***
 
 ## Cost
 
