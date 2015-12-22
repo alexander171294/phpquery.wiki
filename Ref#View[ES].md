@@ -156,3 +156,13 @@ la primer variable ($variables) se puede utilizar ->propiedad \['indice'\] (no e
 `Seleccione categoria <select>{loop=$categorias as $id to $categoria} <option value="{$id}">{$categoria}</option> {/loop}</select>`
 
 Para más información vea la guía de introducción a PHPQuery.
+
+# Cache
+
+## Develop activado
+
+Si el modo desarrollador está activado, la clase gestora de plantillas genera un caché siempre (es decir con cada ejecución uno diferente) para evitar tener problemas a la hora de depurar el código, estos caché son almacenados donde se especifica en la configuración que por defecto es PHPQuery/cache
+
+## Develop desactivado
+
+Cuando el modo desarrollador está desactivado, la clase gestora de plantillas genera un solo caché, (salvo que no exista y en ese caso genera otro cache nuevo para reemplazar el inexistente) y nunca más vuelve a cachear para evitar consumir recursos. Si usted realiza una modificacion con este modo activado, tiene dos alternativas, borrar el caché desde la carpeta, o activar el modo desarrollador y refrezcar la página para que actualice el caché.
