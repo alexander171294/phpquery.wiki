@@ -33,6 +33,24 @@ A continuación se especificarán los detalles de todas las funciones públicas 
 
 ## init
 
+### Objetivo
+
+El objetivo de la función init es inicializar las configuraciones básicas y carga de componentes necesarios para el funcionamiento del framework, debe ser ejecutada previo a la declaración de controladores, definiciones de controladores y autocalls.
+
+### Detalles
+
+El parametro principal es un booleano correspondiente a la variable DevMode (modo desarrollador) en caso de estar seteado como verdadero, se activan los mensajes de errores, y los dumps de consumo.
+Por defecto activado.
+
+Si usted está programando por favor setee el parametro en verdadero, si usted ya finalizó el desarrollo y su aplicación está lista para publicarse por favor setee este valor en falso.
+
+### Ejemplos
+
+`_::init();`
+
+`_::init(true);`
+
+`_::init(false);`
 
 ## declare/define_controller
 
