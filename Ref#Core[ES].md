@@ -76,7 +76,17 @@ Si ejecuta la función antes de la carga automática, la carga automática para 
 
 ## declare_extra
 
+### Objetivos
 
+Carga un archivo de la carpeta extras evitando la carga multiple en caso de redirecciones y otros. El objetivo de estos archivos es incorporar funciones de uso común que no se deseen implementar como componente sino simples funciones propias para ayudar al desarrollo de un proyecto específico.
+
+### Detalles
+
+Permite por su parametro cargar archivos una sola vez por ejecución de la carpeta "extras" definida en coreData. Similar a require_once pero todos los archivos cargados son "logueados" para en un futuro crear una función que liste todas los archivos cargados y su motivo (para poder debuguear, analizar y optimizar los códigos)
+
+### Ejemplos
+
+_::declare_extra('archivo');
 
 ## declare_component
 
