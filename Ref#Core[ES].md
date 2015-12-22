@@ -54,6 +54,8 @@ Si usted está programando por favor setee el parametro en verdadero, si usted y
 
 ## declare/define_controller
 
+La referencia de las funciones define_controller y declare_controllers son propias del manejo de controladores y puede verlas en la [pagina de referncias de controladores](https://github.com/alexander171294/phpquery/wiki/Ref%23Controllers%5BES%5D)
+
 ## declare_model
 
 ## declare_extra
