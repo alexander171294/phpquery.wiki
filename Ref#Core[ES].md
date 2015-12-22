@@ -1,3 +1,32 @@
+# Indice
+
+**Funciones**
+* init
+* declare/define_controller
+* declare_model
+* declare_extra
+* declare_component
+* define_autocall
+* execute
+* attach_footer
+* isPost
+* factory
+* redirect
+* cost
+
+**Propiedades**
+* $db
+* $view
+* $models
+* $session
+* $post - $get - $request
+* $cookie
+* $globals
+* $isPost
+
+**Otros detalles**
+* obsoletos
+
 # Funciones
 
 ## init
@@ -46,7 +75,7 @@
 
 ## $globals
 
-## isPost()
+## $isPost
 
 # Otros detalles
 
