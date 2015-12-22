@@ -58,7 +58,25 @@ La referencia de las funciones define_controller y declare_controllers son propi
 
 ## declare_model
 
+### Objetivos
+
+Función diseñada para cargar los modelos necesarios para la ejecución del código, en la versión 1.0 RC-1 y todas las siguientes versiones se implementó la carga automática de estos modelos, cuando usted instancia un objeto de una clase inexistente se trata de cargar el modelo correspondiente.
+
+### Detalles
+
+Actualmente no es necesaria la utilización de esta función, es ejecutada automáticamente a la hora de cargar un modelo, de modo que usted no necesita llamar dicha función, de igual forma sigue existiendo porque el sistema de carga automática utiliza esta función para cargar aquellos modelos no cargados.
+
+No obstante si usted desactiva el sistema de carga automática por cualquier conflicto necesitaría llamar a dicha función para cargar todos los modelos.
+
+Si ejecuta la función antes de la carga automática, la carga automática para dicho modelo no se ejecutará.
+
+### Ejemplos
+
+`_::declare_model('nombreModelo');`
+
 ## declare_extra
+
+
 
 ## declare_component
 
