@@ -213,6 +213,8 @@ if(_::isPost()){ echo 'se envio un formulario'; } else { echo 'no se envio un fo
 ## factory
 
 ### Objetivos
+
+
 ### Detalles
 ### Ejemplos
 
@@ -230,9 +232,27 @@ if(_::isPost()){ echo 'se envio un formulario'; } else { echo 'no se envio un fo
 
 ### Set_time
 
+Inicia el conteo de recursos a partir del momento en que es llamada, utiliza una Key para luego con get_cost obtener los recursos contados desde ese punto y no confundir con otras cuentas.
+
+_::set_time('KEY');
+
+Si se llama dos veces para la misma key, la segunda ejecución reinicia el conteo.
+
 ### get_cost
 
+Obtiene los costos utilizando una key si no se setea parametro se refiere a los costos generales.
+
+_::get_cost('KEY');
+
+devuelve STRING formatted.
+
 ### saved_costs
+
+Se comprueba si ya fué iniciada la cuenta de recursos para una key especifica
+
+_::saved_costs('KEY'); 
+
+Devuelve boolean.
 
 # Propiedades
 
