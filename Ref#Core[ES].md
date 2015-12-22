@@ -305,15 +305,15 @@ Contiene un listado de los modelos cargados automáticamente o manualmente.
 
 ## $session
 
-Contiene arreglo asociativo con las variables de session (Objetos de tipo sessionVar, vea la referncia de inputVars)
+Contiene arreglo asociativo con las variables de session (Objetos de tipo sessionVar, vea la [referencia de inputVars](https://github.com/alexander171294/phpquery/wiki/Ref%23inputVars%5BES%5D))
 
 ## $post - $get - $request
 
-Contienen arreglos asociativos con las variables de post, get, y request (objetos de tipo postVar, getVar, requestVar, respectivamente, ver la referencia de inputVars).
+Contienen arreglos asociativos con las variables de post, get, y request (objetos de tipo postVar, getVar, requestVar, respectivamente, ver la [referencia de inputVars](https://github.com/alexander171294/phpquery/wiki/Ref%23inputVars%5BES%5D)).
 
 ## $cookie
 
-Contiene un arreglo asociativo con las variables de cookies (Objetos de tipo cookieVar, vea la referencia de inputVars)
+Contiene un arreglo asociativo con las variables de cookies (Objetos de tipo cookieVar, vea la [referencia de inputVars](https://github.com/alexander171294/phpquery/wiki/Ref%23inputVars%5BES%5D))
 
 ## $globals
 
