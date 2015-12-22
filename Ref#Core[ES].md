@@ -238,8 +238,23 @@ Devuelve todos los objetos.
 ## redirect
 
 ### Objetivos
+
+Redireccionar un controlador hacia otro, se puede hacer internamente pasando como parametro el controlador a cargar, la idea es que desde un controlador erroneo se pueda ejecutar el controlador correcto sin redireccion HTML, aunque tiene un parametro para lanzar un header con una redirección.
+
 ### Detalles
+
+El primer parametro es el nombre del controlador a ser ejecutado, el segundo un boolean que establece si en vez de hacer una redirección hacia otro controlador se hace utilizando header location para redireccionar html.
+
+Si usted utiliza true en el segundo parametro (por defecto true) se tratará de ejecutar otro controlador.
+
+Si usted utiliza false en el segundo parámetro el primer parámetro debería ser una url (link) para redireccionar por http.
+En este segundo caso, al final de la redirección se envía un "die" para frenar el resto de la ejecución. En el primer caso esto no ocurre y el código del primer controlador sigue funcionando por lo que debería utilizar un return para evitar eso.
+
 ### Ejemplos
+
+`return _::redirect('otroControlador');`
+
+`_::redirect('http://google.com', false);`
 
 ***
 
