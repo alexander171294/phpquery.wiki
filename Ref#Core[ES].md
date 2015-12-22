@@ -322,6 +322,7 @@ Contiene un arreglo con información global (y se pueden cargar datos personaliz
 Por el momento (versión 1.0-RC1) contiene los siguientes valores:
 
 ['controller'] nombre del controlador actualmente ejecutado
+
 ['fileController'] nombre del archivo que contiene el controlador actualmente ejecutado.
 
 ## $isPost
@@ -330,8 +331,24 @@ Propiedad que tiene el mismo efecto que la función isPost()
 
 # Otros detalles
 
+## Diferencia de terminología
+
+En esta sección se hace referencia a Obsoletos como funciones que aún pueden utilizarse pero fueron reemplazadas por nuevas y no se recomienda la utilización de las funciones obsoletas, sin embargo la utilización de las mismas no genera ningún tipo de error, tampoco incompatibilidad.
+Cuando hacemos referencia a funciones descontinuadas son aquellas que literalmente ya NO EXISTEN, por lo que la llamada a las mismas causan un error, en esta sección se dejará la última versión de PHPQuery que soporta estas funciones (como obsoletas pero de igual forma lo soportan), para que en el caso de que una actualización haya dejado un código sin funcionar usted pueda regresar a una versión anterior estable, o una versión LTS que soporte esto.
+LTS hace referencia a versiones de soporte extendido que aceptan muchas funciones viejas pero con los últimos cambios disponibles.
+
 ## Obsoletos
 
 ### attach_header
 
+Función equivalente a _::define_autocall pero sin el segundo parametro que muestra el consumo, esta función es anterior a la versión 1.0-RC1 y fué reemplazada por define_autocall en una instancia prematura del desarrollo.
+
+La funcion contraparte attach_footer puede ser reemplazada en un futuro por define_autocall_end
+
 ### load_requires
+
+Función que cargaba algunos componentes, que actualmente se cargan por _::declare_component, en códigos viejos aún puede utilizarse por lo que se mantiene 
+
+## Descontinuados
+
+por el momento no hay funciones descontinuadas.
