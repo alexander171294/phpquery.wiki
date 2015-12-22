@@ -16,6 +16,11 @@
 * [Utilizar IF](https://github.com/alexander171294/phpquery/wiki/Ref%23View%5BES%5D#if-en-la-vista)
 * [Utilizar FOR o LOOP](https://github.com/alexander171294/phpquery/wiki/Ref%23View%5BES%5D#loop)
 
+**Caché**
+
+* [Develop activado](https://github.com/alexander171294/phpquery/wiki/Ref%23View%5BES%5D#develop-activado)
+* [Develop desactivado](https://github.com/alexander171294/phpquery/wiki/Ref%23View%5BES%5D#develop-desactivado)
+
 # Referencias de clase View para desarrolladores PHP:
 
 ## Agregar variable a vista
