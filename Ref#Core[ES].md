@@ -289,9 +289,19 @@ Devuelve boolean.
 
 ## $db
 
+Contiene el resultado del componente ORM (si se hizo un force_CDC este parametro puede llegar a ser nulo, depende completamente de la función de la nueva librería cargada).
+
+El actual orm devuelve una instancia de PDO que le permite generar consultas directamente desde cualquier lugar, aunque recomendamos no utilizarlo en controladores.
+
 ## $view
 
+Contiene el resultado del componente VIEW (si se hizo un force_cdc este prametro puede llegar a ser nulo, depende completamente de la función de la nueva librería cargada).
+
+El actual view devuelve una instancia de si mismo, que le permite asignar variables, y cargar plantillas directamente desde cualquier lugar, aunque recomendamos no utilizarlo en modelos.
+
 ## $models
+
+Contiene un listado de los modelos cargados automáticamente o manualmente.
 
 ## $session
 
