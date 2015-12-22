@@ -248,7 +248,8 @@ El primer parametro es el nombre del controlador a ser ejecutado, el segundo un 
 Si usted utiliza true en el segundo parametro (por defecto true) se tratará de ejecutar otro controlador.
 
 Si usted utiliza false en el segundo parámetro el primer parámetro debería ser una url (link) para redireccionar por http.
-En este segundo caso, al final de la redirección se envía un "die" para frenar el resto de la ejecución. En el primer caso esto no ocurre y el código del primer controlador sigue funcionando por lo que debería utilizar un return para evitar eso.
+
+Hay que tener en cuenta que el primer redirect (hacia otro controlador) no frena la ejecución del controlador actual por lo que debería utilizar un return para evitar la continuidad de la ejecución del controlador actual.
 
 ### Ejemplos
 
