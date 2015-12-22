@@ -86,21 +86,80 @@ Permite por su parametro cargar archivos una sola vez por ejecución de la carpe
 
 ### Ejemplos
 
-_::declare_extra('archivo');
+`_::declare_extra('archivo');`
 
 ## declare_component
 
+### Objetivos
+
+La idea del framework es cargar librerías por demanda y no que estén siempre disponibles, de modo que las librerías que usted necesite utilizar debe declararlas antes de utilizarlas, esto incluirá el archivo en cuestión y dejará un registro.
+Incluso el propio framework carga algunas partes de si mismo como componentes (y pueden ser reemplazados por otros, mecanismo conocido como Force_CDC). Esto reduce el impacto en los recursos disponibles y permite distribuir mucho mejor las cargas.
+
+### Detalles
+
+Si usted necesita utilizar una librería externa, por ejemplo una clase para enviar emails, puede poner la librería dentro de phpQuery/components/thirdparty y luego cargar el archivo con _::declare_component('nombreArchivo');
+
+Por defecto hay algunas librerías que usted puede utilizar (por favor revisar el apartado de referencias de librerías de terceros).
+
+### Ejemplos
+
+`_::declare_component('curl');`
+
 ## define_autocall
+
+### Objetivos
+
+El objetivo de autocall era crear un "controlador" que sea ejecutado al mismo tiempo que se define, es decir una función que se ejecute siempre. Para lo cual se creó la función autocall, que define una funcion y ademas la ejecuta
+
+### Detalles
+
+**Si se define en el archivo index** (o similar momento de ejecución)
+
+La función será ejecutada previo a cualquier controlador, y se ejecutará SIEMPRE.
+
+**Si se define en el archivo de un controlador**
+
+La función se ejecutará en la carga de cualquier controlador de ese archivo. Y antes de que se ejecute cualquier controlador.
+
+**Si se define en un controlador**
+
+La función definida dentro de un controlador será ejecutada en el momento que es definida (junto con el controlador) esta práctica **NO ES RECOMENDADA**, sugerimos crear una función en un archivo extra, cargarlo y llamar a dicha función, la autoejecución de una función en su declaración con el solo objetivo de particionar visualmente el código es una carga innecesaria.
+
+La función define_autocall también incluye un segundo parametro booleano para dumpear el consumo de recursos de la misma (como el define_controller)
+
+### Ejemplos
+
+_::define_autocall(function(){ echo 'Hola mundo!'; });
 
 ## execute
 
+### Objetivos
+### Detalles
+### Ejemplos
+
 ## attach_footer
+
+### Objetivos
+### Detalles
+### Ejemplos
 
 ## isPost
 
+### Objetivos
+### Detalles
+### Ejemplos
+
 ## factory
 
+### Objetivos
+### Detalles
+### Ejemplos
+
 ## redirect
+
+### Objetivos
+### Detalles
+### Ejemplos
 
 ## Cost
 
