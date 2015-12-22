@@ -1,15 +1,15 @@
 # Indice
 
 **Declare**
-* Uso general
-* Detalles técnicos
+* [Uso general](https://github.com/alexander171294/phpquery/wiki/Ref%23Controllers%5BES%5D#uso-general)
+* [Detalles técnicos](https://github.com/alexander171294/phpquery/wiki/Ref%23Controllers%5BES%5D#detalles-t%C3%A9cnicos)
 
 **Define**
-* Uso general
-* Detalles técnicos
+* [Uso general](https://github.com/alexander171294/phpquery/wiki/Ref%23Controllers%5BES%5D#uso-general-1)
+* [Detalles técnicos](https://github.com/alexander171294/phpquery/wiki/Ref%23Controllers%5BES%5D#detalles-t%C3%A9cnicos-1)
 
 **Execute**
-* Introducción
+* [Introducción](https://github.com/alexander171294/phpquery/wiki/Ref%23Controllers%5BES%5D#introducci%C3%B3n)
 
 # Declare
 
@@ -45,7 +45,7 @@ No necesariamente debe estar definido el controlador declarado, es decir no nece
 
 ## Uso general
 
-_::define_controller('nombre', function(){})
+`_::define_controller('nombre', function(){})`
 
 Es utilizado para definir al controlador en cuestión (previamente declarado).
 
