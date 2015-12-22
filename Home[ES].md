@@ -1,4 +1,4 @@
-Elige otro idoma: Español - Ingles
+Elige otro idoma: [Ingles](https://github.com/alexander171294/phpquery/wiki)
 
 Bienvenido a la wiki de PHPQuery, aquí puedes obtener todos los detalles, información sobre el código y todo lo que necesites!
 
