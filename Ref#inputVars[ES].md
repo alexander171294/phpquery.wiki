@@ -46,19 +46,19 @@ Y fué diseñada para eliminar o reemplazar partes del valor del objeto.
 
 La función Filter funciona diferente dependiendo del parámetro Type, que puede ser de los siguientes valores:
 
-** FILTER_DELETE **
+**FILTER_DELETE**
 
 Eliminar o reemplazar por $value, el valor de $match en la cadena. 
 
-** FILTER_TO_EOL **
+**FILTER_TO_EOL**
 
-Elimina desde $match hasta el final del valor del objeto
+To end of line, elimina desde $match hasta el final del valor del objeto
 
-** FILTER_TO_SOL **
+**FILTER_TO_SOL**
 
-Elimina desde $match hasta el inicio del valor del objeto
+To start of line, elimina desde $match hasta el inicio del valor del objeto
 
-** USE_REGEX **
+**USE_REGEX**
 
 Similar a FILTER_DELETE, pero match puede ser una expresión regular.
 
