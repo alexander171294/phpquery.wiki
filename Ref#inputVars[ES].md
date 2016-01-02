@@ -146,16 +146,20 @@ Similar en php nativo: (Vea variable por referencia)
 
 `$var = &$_SESSION['index'];`
 
+## Establecer valores
+
 `$obj->set('valor');`
 
 Equivalente en php nativo a:
 
 `$_SESSION['index'] = 'valor';`
 
-
-
-## Establecer valores
-
 ## Eliminar variable
+
+`$obj->destroy();`
+
+Equivalente en php nativo a:
+
+`unset($_SESSION['index']);`
 
 # cookieVar
