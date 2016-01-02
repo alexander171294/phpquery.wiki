@@ -52,11 +52,11 @@ Eliminar o reemplazar por $value, el valor de $match en la cadena.
 
 **FILTER_TO_EOL**
 
-To end of line, elimina desde $match hasta el final del valor del objeto
+Filter to End Of Line, elimina desde $match hasta el final del valor del objeto
 
 **FILTER_TO_SOL**
 
-To start of line, elimina desde $match hasta el inicio del valor del objeto
+Filter to Start Of Line, elimina desde $match hasta el inicio del valor del objeto
 
 **USE_REGEX**
 
