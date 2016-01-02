@@ -163,3 +163,25 @@ Equivalente en php nativo a:
 `unset($_SESSION['index']);`
 
 # cookieVar
+
+## Crear cookie
+
+En caso de existir automáticamente adquiere el valor de la cookie.
+
+$cookie = new cookieVar('nombre de cookie');
+
+En caso de no existir la cookie se crea vacía.
+
+## Setear un nuevo valor
+
+Tanto para cookies existentes o no existentes:
+
+$cookie->set('Nuevo valor de cookie', $lifetime);
+
+Para ver como funciona la clase _date por favor leer la referencia correspondiente, lifetime debe ser una instancia de _date.
+
+## Eliminar cookie
+
+Esto envía una solicitud al navegador para borrar la cookie.
+
+$cookie->destroy();
