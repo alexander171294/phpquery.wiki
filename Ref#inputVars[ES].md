@@ -116,11 +116,15 @@ es lo mismo que:
 
 `$var = new objectVar($_POST['ejemplo']);`
 
+***
+
 `$var = new getVar('ejemplo');`
 
 es lo mismo que:
 
 `$var = new objectVar($_GET['ejemplo']);`
+
+***
 
 `$var = new requestVar('ejemplo');`
 
@@ -129,5 +133,29 @@ es lo mismo que:
 `$var = new objectVar($_REQUEST['ejemplo']);`
 
 # sessionVar
+
+## Introducción
+
+Los objetos de sessión soportan todas las funciones y métodos de objectVar
+
+## Crear variable de sesion
+
+`$obj = new sessionVar('index');`
+
+Similar en php nativo: (Vea variable por referencia)
+
+`$var = &$_SESSION['index'];`
+
+`$obj->set('valor');`
+
+Equivalente en php nativo a:
+
+`$_SESSION['index'] = 'valor';`
+
+
+
+## Establecer valores
+
+## Eliminar variable
 
 # cookieVar
